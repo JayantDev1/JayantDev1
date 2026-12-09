@@ -86,13 +86,19 @@ I enjoy building practical projects to strengthen my programming and development
 
 ### GitHub Statistics
 
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JayantDev1&show_icons=true&theme=default&hide_border=true" alt="GitHub Statistics"/>
+<img src="https://github-stats-extended.vercel.app/api?username=JayantDev1&show_icons=true&theme=github_dark&hide_border=true"
+     alt="Jayant GitHub Statistics"
+     height="170"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JayantDev1&layout=compact&theme=default&hide_border=true" alt="Top Programming Languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JayantDev1&layout=compact&theme=github_dark&hide_border=true"
+     alt="Jayant Top Programming Languages"
+     height="170"/>
 
 </div>
+
 
 ### 🔥 GitHub Contribution Streak
 
