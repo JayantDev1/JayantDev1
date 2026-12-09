@@ -104,11 +104,15 @@ I enjoy building practical projects to strengthen my programming and development
 
 ### 📈 GitHub Contributions
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JayantDev1&theme=minimal&hide_border=true" width="100%" alt="GitHub Contributions"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JayantDev1&theme=github-compact&hide_border=true"
+width="100%"
+alt="Jayant's GitHub Contribution Graph"/>
 
 </div>
+
 
 ---
 
