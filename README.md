@@ -42,8 +42,7 @@ I am passionate about building software applications, learning new technologies,
 | 🎯 Career Goal | Software Engineer |
 | 💡 Interests | Web Development · Problem Solving · Software Development · AI/ML |
 | 🌱 Currently Learning | Java · DSA · JavaScript · React |
-| 📫 Email | [Contact Me](mailto:jayantnathsharma1@gmail.com) |
-| 💼 LinkedIn | [Connect with Me](https://linkedin.com/in/jayant-nath-sharma-a64536395/) |
+
 
 ---
 
@@ -121,6 +120,24 @@ alt="Jayant's GitHub Contribution Graph"/>
 
 
 ---
+
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/jayant-nath-sharma-a64536395/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+
+  <a href="mailto:jayantnathsharma1@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <a href="https://github.com/JayantDev1">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
+
 
 ## 🤝 Let's Collaborate
 
